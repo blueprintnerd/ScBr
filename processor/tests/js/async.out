@@ -1,0 +1,59 @@
+start
+a1
+end
+got hello
+in gen boom
+cleanup
+{ value: 1, done: false } { value: 2, done: false } { value: 'c', done: false } { value: 9, done: true } { value: undefined, done: true }
+got undefined
+cleanup
+{ value: 'r', done: true } { value: undefined, done: true }
+got undefined
+cleanup
+r 9
+[ 1, 2, 7, 8 ]
+0
+1
+2
+closed
+closed
+0 1
+Promise { 1 } Promise { <pending> } Promise { <pending> } Object [Generator] {} Promise { undefined }
+true
+micro1
+qm
+a2
+t TypeError
+finally
+wr ok
+onrej E
+micro2
+[
+  { status: 'fulfilled', value: 1 },
+  { status: 'rejected', reason: 2 }
+]
+AggregateError [ 1 ] All promises were rejected
+ag 1
+thenable
+thenable
+pass 1
+[ 2, 4, 6 ]
+after 5
+this ok
+2
+timeout 0
+ag 2
+fa1
+fa2
+{ value: 1, done: false } { value: 'early', done: true } { value: undefined, done: true }
+fast
+all [ 1, 2, 3 ]
+any
+slept
+caught rej
+fin
+ret
+iv 1
+iv 2
+iv 3
+timeout 2500

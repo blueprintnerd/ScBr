@@ -1,0 +1,14 @@
+const log = (...a) => console.log(...a); const sleep = (ms, v) => new Promise(r => setTimeout(r, ms, v));
+log('start'); setTimeout(() => log('timeout 0'), 0); setTimeout(() => log('timeout 2500'), 2500); Promise.resolve().then(() => log('micro1')).then(() => log('micro2')); queueMicrotask(() => log('qm'));
+(async () => { log('a1'); await null; log('a2'); const v = await sleep(500, 'slept'); log(v); try { await Promise.reject(new Error('rej')); } catch (e) { log('caught', e.message); } finally { log('fin'); } return 'ret'; })().then(log);
+async function thrower() { throw new TypeError('x'); } thrower().catch(e => log('t', e.name)); log('end');
+Promise.all([1, sleep(300, 2), Promise.resolve(3)]).then(v => log('all', v)); Promise.allSettled([1, Promise.reject(2)]).then(v => log(v)); Promise.race([sleep(600, 'slow'), sleep(200, 'fast')]).then(log);
+Promise.any([Promise.reject(1), sleep(400, 'any')]).then(log); Promise.any([Promise.reject(1)]).catch(e => log(e.constructor.name, e.errors, e.message)); Promise.reject(5).finally(() => log('finally')).catch(e => log('after', e));
+function* g() { const x = yield 1; log('got', x); try { yield 2; } catch (e) { log('in gen', e); yield 'c'; } finally { log('cleanup'); } return 9; }
+const it = g(); log(it.next(), it.next('hello'), it.throw('boom'), it.next(), it.next()); const it2 = g(); it2.next(); it2.next(); log(it2.return('r'), it2.next());
+function* del() { const r = yield* g(); log('r', r); yield* [7, 8]; } log([...del()]); function* inf() { let i = 0; try { while (true) yield i++; } finally { log('closed'); } } for (const x of inf()) { if (x > 2) break; log(x); } const [p, q] = inf(); log(p, q);
+async function* ag() { yield 1; await sleep(1); yield sleep(1, 2); return 3; } (async () => { for await (const x of ag()) log('ag', x); for await (const y of [sleep(1, 'fa1'), 'fa2']) log(y); const i = ag(); log(await i.next(), await i.return('early'), await i.next()); })();
+const thenable = { then(r) { r('thenable'); } }; Promise.resolve(thenable).then(log); (async () => log(await thenable))(); let n = 0; const iv = setInterval(() => { log('iv', ++n); if (n == 3) clearInterval(iv); }, 700); clearTimeout(setTimeout(() => log('never'), 1));
+const { promise, resolve } = Promise.withResolvers(); promise.then(v => log('wr', v)); resolve('ok'); log(Promise.resolve(1), Promise.reject(2).catch(() => { }), new Promise(() => { }), g(), (async () => { })());
+(async () => { const r = await Promise.all([1, 2, 3].map(async x => { await null; return x * 2; })); log(r); const o = { async m() { return this.v; }, v: 'this ok' }; log(await o.m()); const arrow = async x => x + 1; log(await arrow(1)); })();
+Promise.resolve(1).then(2).then(v => log('pass', v)); new Promise((_, r) => r(new Error('E'))).then(() => log('no'), e => log('onrej', e.message)); class MyP extends Promise { } log(new MyP(() => { }) instanceof MyP);

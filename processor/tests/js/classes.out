@@ -1,0 +1,21 @@
+A { x: 'init', v: 5 } B { x: 'init', v: 10, y: 11, z: 'A(10)' } 20 b1 A(5) BA(10) [ 5, 20 ] priv20 c1
+2 sp! true false [ B { x: 'init', v: 2, y: 3, z: 'A(2)' }, 'B' ] true B 1 true function
+A(2) true C { x: 'init', v: 6, y: 7, z: 'A(6)' }
+D(3) [ 1, 2, 3 ] 6 12 3 true true true
+E2 bad 42 true true E2: bad [object Error]
+Class constructor A cannot be invoked without 'new'
+ReferenceError Must call super constructor in derived class before accessing 'this' or returning from derived constructor
+Cannot read properties of undefined (reading 'y')
+TypeError Receiver must be an instance of class A
+3 Old { n: 4 } true
+undefined true
+ { f: 2 } 1 [class (anonymous)] [class Foo extends A]
+[ [ 0, 0, 15 ], [ 1, 2, 16 ] ]
+1 2 7
+{ over: 1 }
+9
+[ 'constructor', 'init', 'p', 'callPriv', 'toString', 'comp1' ] [ 'x', 'v', 'y', 'z' ]
+sg get g
+1 [ 'own' ] { inherited: 1 } true false
+[object TT] true Object [T2] {}
+default ts 4 6

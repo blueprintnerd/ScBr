@@ -1,0 +1,83 @@
+[ 0, 1, 2 ]
+[ 3, 3, 3 ]
+aaa bbb
+10 11 20
+0 0
+0 1
+1 0
+1 1
+in
+one str dfall dfall d7 nine
+sw 0
+sw 2
+sw 4
+t 0
+f 0
+f 1
+t 2
+f 2
+f 3
+fin 0
+fin 1
+fin 2
+1
+finally
+try
+got2
+1 5 { d: 2, e: 3 } { f: 4, g: 5 }
+1 10 [ 4, 5 ]
+2 1
+{ x: 'h', y: 'i', z: 7 }
+[ 1, undefined, 3, 4, [] ] [ 1, 2, 'x', 'y', [ 8, 9 ] ] 0
+[ 10, 2, 12 ]
+32-3
+3 { a: 5 } undefined
+undefined object function undefined bigint symbol
+set! 1 2 4 true {
+  '3': 4,
+  v: [Getter/Setter],
+  comp: 1,
+  'quo-ted': 2,
+  m: [Function: m],
+  am: [AsyncFunction: am],
+  g: [GeneratorFunction: g],
+  _v: 'set!'
+}
+undefined undefined true set! dflt 0 2 3
+7
+{ n: 36, k: 'k' }
+5 7 7 5 -5 3 -6 false undefined
+[ 3, 3 ] 5
+a2bnx q\n|w|1,2
+true false true false true true true true true true
+function h
+block
+ReferenceError: Cannot access 'tdz' before initialization
+TypeError: Assignment to constant variable.
+ReferenceError: undefinedVar is not defined
+TypeError: Cannot read properties of null (reading 'foo')
+TypeError: Cannot set properties of undefined (setting 'foo')
+TypeError: q.foo is not a function
+TypeError: Cannot read properties of undefined (reading 'b')
+TypeError: q is not a function
+TypeError: (intermediate value) is not a constructor
+TypeError: notIter is not iterable
+RangeError: Maximum call stack size exceeded
+12 10
+1
+2
+z
+a
+a 1
+😀 2
+b 1
+3628800 me  Q
+[ <1 empty item>, 1, <1 empty item>, 2 ] 3 [ 'a', 'b', 'c', 1, 2 ] { a: 1, b: 2 }
+else
+42 2
+0.30000000000000004 1e+21 1e-7 123456789012345680000 255 3 15 0.5 5 1000 -0 true -Infinity 2 -2 1024 0.5 3 -4 15 -2147483648 1 7 6
+true object undefined
+object 1 y
+6
+3 0 3
+9

@@ -1,0 +1,131 @@
+let a = 1; let a = 2; -> SyntaxError: Identifier 'a' has already been declared
+var x = ; -> SyntaxError: Unexpected token ';'
+for ( -> SyntaxError: Unexpected end of input
+({a:1 -> SyntaxError: Unexpected end of input
+1 + -> SyntaxError: Unexpected end of input
+"abc -> SyntaxError: Invalid or unexpected token
+return 1 -> SyntaxError: Illegal return statement
+break; -> SyntaxError: Illegal break statement
+let [q] -> SyntaxError: Missing initializer in destructuring declaration
+const z1; -> SyntaxError: Missing initializer in const declaration
+a => { } () -> SyntaxError: Unexpected token '('
+5 = 3 -> SyntaxError: Invalid left-hand side in assignment
+`${ -> SyntaxError: Unexpected end of input
+class A { constructor(){} constructor(){} } -> SyntaxError: A class may only have one constructor
+({a=1}) -> SyntaxError: Invalid shorthand property initializer
+if (1) else -> SyntaxError: Unexpected token 'else'
+x y -> SyntaxError: Unexpected identifier 'y'
+/(/ -> SyntaxError: Invalid regular expression: /(/: Unterminated group
+1n+1 -> TypeError: Cannot mix BigInt and other types, use explicit conversions
+Symbol()+"" -> TypeError: Cannot convert a Symbol value to a string
+[].reduce((a,b)=>a) -> TypeError: Reduce of empty array with no initial value
+new Array(-1) -> RangeError: Invalid array length
+"x".repeat(-1) -> RangeError: Invalid count value: -1
+(1).toFixed(101) -> RangeError: toFixed() digits argument must be between 0 and 100
+Object.defineProperty(1,"a",{}) -> TypeError: Object.defineProperty called on non-object
+new Proxy({},null) -> TypeError: Cannot create proxy with a non-object as target or handler
+JSON.parse("[1,]") -> SyntaxError: Unexpected token ']', "[1,]" is not valid JSON
+[...undefined] -> TypeError: undefined is not iterable
+new Map([1]) -> TypeError: Iterator value 1 is not an entry object
+var {a} = null -> TypeError: Cannot destructure property 'a' of 'null' as it is null.
+(({a})=>a)() -> TypeError: Cannot destructure property 'a' of 'undefined' as it is undefined.
+undefined() -> TypeError: undefined is not a function
+var ff={}; ff.g.h() -> TypeError: Cannot read properties of undefined (reading 'h')
+new 5 -> TypeError: 5 is not a constructor
+var o={};new o.x() -> TypeError: o.x is not a constructor
+1 in 2 -> TypeError: Cannot use 'in' operator to search for '1' in 2
+({}) instanceof 5 -> TypeError: Right-hand side of 'instanceof' is not an object
+class Q extends 5 {} -> TypeError: Class extends value 5 is not a constructor or null
+decodeURIComponent("%") -> URIError: URI malformed
+[].at.call(null) -> TypeError: Cannot convert undefined or null to object
+Promise() -> TypeError: Promise constructor cannot be invoked without 'new'
+new Promise() -> TypeError: Promise resolver undefined is not a function
+Symbol.prototype.toString.call(1) -> TypeError: Symbol.prototype.toString requires that 'this' be a Symbol
+structuredClone(()=>1) -> DataCloneError: ()=>1 could not be cloned.
+0.1.toString(1) -> RangeError: toString() radix argument must be between 2 and 36
+BigInt(1.5) -> RangeError: The number 1.5 cannot be converted to a BigInt because it is not an integer
+BigInt("x") -> SyntaxError: Cannot convert x to a BigInt
+Object.setPrototypeOf(Object.preventExtensions({}),{}) -> TypeError: #<Object> is not extensible
+var c1={};c1.__proto__=c1 -> TypeError: Cyclic __proto__ value
+[3,2,1].sort(5) -> TypeError: The comparison function must be either a function or undefined: 5
+[1].forEach() -> TypeError: undefined is not a function
+new Date(NaN).toISOString() -> RangeError: Invalid time value
+[Function (anonymous)]
+"use strict"; undeclared1 = 5 -> ReferenceError: undeclared1 is not defined
+undefined
+[ 0, 1, 2 ]
+5
+undefined
+01
+[ 1, undefined, 3 ]
+0
+[
+  { value: 1, done: false },
+  { value: 2, done: false },
+  { value: 5, done: true }
+]
+2
+NaN
+2AA
+64
+-4
+x
+3
+[ 1, 2 ]
+3
+2
+4
+ok
+one
+5
+[ 'a', '😀' ]
+true
+[ '0', '1' ]
+1
+1,2,3
+0.000001 1e-7 1.5e+300 21i3v9
+[
+  0.7999999999999999,
+  434.99999999999994,
+  3.3000000000000003,
+  0.3333333333333333,
+  33.333333333333336,
+  5e-324,
+  9007199254740992,
+  18446744073709552000,
+  10000000000000000
+]
+NaN
+1
+NaN
+3
+[ 1, 2 ]
+7
+true
+1,10,5
+24
+Cannot assign to read only property 'y' of object '#<Object>'
+1,1|2,1|b,1|a,1
+function(){/*c*/}
+fnn
+
+aBC
+0
+[ 'a', 'b' ]
+[]
+[ '' ]
+[ 'a', 'b', '' ]
+a$c
+a[]c
+a
+abac
+6
+true
+bc
+RegExp("[").source -> SyntaxError: Invalid regular expression: /[/: Unterminated character class
+12
+2500
+012
+Error: msg true []
+Error: q true
+inner
